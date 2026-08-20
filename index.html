@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulaire de contact</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <form id="contactForm" class="form-card">
+
+            <h1>Nous contacter</h1>
+
+            <p class="subtitle">
+                Veuillez renseigner vos coordonnées.
+            </p>
+
+            <div class="form-group">
+                <label for="email">Adresse e-mail</label>
+
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="exemple@email.com"
+                    autocomplete="email"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="phone">Numéro de téléphone</label>
+
+                <input
+                    type="tel"
+                    id="phone"
+                    name="phone"
+                    placeholder="+33 6 12 34 56 78"
+                    autocomplete="tel"
+                    required
+                >
+            </div>
+
+            <button type="submit" id="submitButton">
+                Envoyer
+            </button>
+
+            <p id="message" class="message"></p>
+
+        </form>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
